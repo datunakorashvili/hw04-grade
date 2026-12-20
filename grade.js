@@ -1,16 +1,18 @@
-// if else is gamoyenebit qulebis shefaseba
-let score = 93;
+
+// Grade evaluation using if else
+
+let score = 91;
 let grade;
 
-if (score >= 92) {
+if (score >= 91) {
     grade = "A";
-} else if (score >= 82) {
+} else if (score >= 81) {
     grade = "B";
-} else if (score >= 72) {
+} else if (score >= 71) {
     grade = "C";
-} else if (score >= 62) {
+} else if (score >= 61) {
     grade = "D";
-} else if (score >= 52) {
+} else if (score >= 51) {
     grade = "E";
 } else {
     grade = "F";
@@ -37,6 +39,12 @@ switch (grade) {
         break;
     case "E":
         console.log("Passed!");
+        break;
+    default:
+        console.log("Failed!");
+        break;
+}
+
         break;
     default:
         console.log("Failed!");
